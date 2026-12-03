@@ -233,12 +233,20 @@ We welcome contributions of all kinds:
 
 If this tool helps you save time or enhances your projects, consider showing some ❤️ to support its further development:
 
-### Donate
+### Crypto (multi-network)
 
-- **USDT (TRC20)**: `T9zmkRHR49PKNgi2GvFReWzoX6mxvXwCwQ`
-- **BTC**: `3FiGD5moqSctBY93h11H3TvPncWLCe5up5`  
-- **Ethereum (ERC20)**: `0xac25c934e64a95ba38a5ca2c8ca149c8bf13eaa3`  
-- **TRX (TRC20)**: `T9zmkRHR49PKNgi2GvFReWzoX6mxvXwCwQ`  
+| Network / Asset | Address |
+| :--- | :--- |
+| **BTC (Bitcoin)** | `3FiGD5moqSctBY93h11H3TvPncWLCe5up5` |
+| **USDT / USDC — BEP20 (BSC)** | `0xac25c934e64a95ba38a5ca2c8ca149c8bf13eaa3` |
+| **USDT / USDC — ERC20 (Ethereum)** | `0xac25c934e64a95ba38a5ca2c8ca149c8bf13eaa3` |
+| **USDT — TRC20 (Tron)** | `T9zmkRHR49PKNgi2GvFReWzoX6mxvXwCwQ` |
+| **SOL (Solana)** | `E5ap3b8C8hDi8rssmnoosMLer3nRefzaEJQYRW4LdkgE` |
+
+> ⚠️ **Always double-check the network before sending.** Sending on the wrong network means the funds cannot be recovered. Placeholder addresses in this template must be replaced before use.
+
+
+*Every sponsor is listed in the changelog.*
 
 ### Become a Sponsor
 
